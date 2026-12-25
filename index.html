@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrs Ishaq</title>
+<meta name="claude:search" content="Landing page for Mrs Ishaq, a non-profit that helps children in Pakistan get an education whatever their family can afford. Visitors read the mission, see how much has been raised, donate through SadaPay and share a payment screenshot or offer to volunteer over WhatsApp, and share the page. Warm green, sunny yellow and cream design with an illustrated village school scene and a floating WhatsApp button. A charity or NGO website.">
+<meta name="description" content="Mrs Ishaq is a non-profit giving children equal access to education, whatever their family can afford. Donate, volunteer or reach us on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mrs Ishaq | Education for every child">
+<meta property="og:description" content="Equal educational opportunities for all, regardless of financial constraints. PKR 40 lakh+ raised since 2023.">
+<meta property="og:image" content="logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1E6B2A">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NGO","name":"Mrs Ishaq","description":"A non-profit organization dedicated to providing equal educational opportunities to all, regardless of financial constraints.","foundingDate":"2023-10","founder":{"@type":"Person","name":"Muhammad Ali Raza"},"areaServed":"Pakistan","logo":"logo.png"}
+</script>
+<style>
+:root{color-scheme:light dark;
+--green:#2E9B3E;--deep:#1E6B2A;--sun:#F4B53F;--heart:#E2574C;--wa:#25D366;
+--bg:light-dark(#FDF8EE,#0F2418);--card:light-dark(#FFFFFF,#16301F);--ink:light-dark(#18261B,#F4EFE2);--soft:light-dark(#4B5B4E,#BFC9BC);
+--line:light-dark(#EADFC6,#26432F);--sky:light-dark(#FFEFC9,#163222);--sky2:light-dark(#FDF8EE,#0F2418);--band:light-dark(#1E6B2A,#0A1A10);
+--shadow:light-dark(0 18px 40px -22px rgba(30,107,42,.45),0 18px 40px -22px rgba(0,0,0,.8))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fredoka,"Plus Jakarta Sans",sans-serif;font-weight:600;line-height:1.06;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6.4vw,68px)}h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}a{color:inherit}img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:96px 0}
+@media(max-width:700px){section{padding:68px 0}}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft);max-width:36em}
+.hl{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 17px Fredoka,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;background:var(--card);color:var(--ink);transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.sun{background:var(--sun);color:#18261B}
+.btn.wa{background:var(--deep);color:#fff}
+.btn.ghost{background:transparent;border-color:currentColor}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.ph{display:inline-block;border:2px dashed var(--sun);border-radius:8px;padding:0 8px;background:light-dark(#FFF6DF,#2A3A1D);font-style:italic;font-weight:500}
+
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.sc{border-color:var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:74px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 24px Fredoka,sans-serif;margin-right:auto}
+.brand img{width:46px;height:46px}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:600;color:var(--soft);font-size:16px}nav a:hover{color:var(--ink)}
+header .btn{min-height:46px;padding:0 20px;font-size:16px}
+.menu{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;flex:none}
+.menu svg{width:22px;height:22px;margin:auto}
+@media(max-width:880px){
+  header nav{position:absolute;top:74px;left:12px;right:12px;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:var(--shadow);display:none}
+  header nav.open{display:flex}
+  header nav a{padding:14px 16px;font-size:18px;border-radius:12px}
+  header nav a:hover{background:var(--bg)}
+  .menu{display:grid}
+  header .wa-top{display:none}
+}
+@media(max-width:420px){header .btn.sun{padding:0 16px}.brand{font-size:21px}.brand img{width:40px;height:40px}}
+
+.hero{background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 100%);padding:56px 0 40px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:600;margin-bottom:22px}
+.pill i{width:22px;height:22px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.pill i svg{width:12px;height:12px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 36px}
+.facts{display:flex;flex-wrap:wrap;gap:20px 32px;padding-top:24px;border-top:1px solid var(--line)}
+.facts b{display:block;font:600 28px/1.15 Fredoka,sans-serif;color:var(--green)}
+.facts span{font-size:15px;color:var(--soft)}
+.scene{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(30,107,42,.18))}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{order:-1;max-width:540px;width:100%;margin:0 auto}}
+
+.reality .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:900px){.reality .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+.kids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:440px}
+.kid{aspect-ratio:3/4;border-radius:26px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;padding:14px}
+.kid.out{background:transparent;border:2px dashed var(--heart)}
+.kid.out svg{opacity:.35}
+.kid svg{width:100%;height:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:14px}
+.cap a{color:var(--green);font-weight:600}
+.stat{font:700 clamp(54px,8vw,92px)/1 Fredoka,sans-serif;color:var(--heart);margin-bottom:10px}
+
+.mission{background:var(--card);border-block:1px solid var(--line)}
+.head2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:48px}
+@media(max-width:900px){.head2{grid-template-columns:minmax(0,1fr);gap:12px}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.pillar{background:var(--bg);border-radius:28px;padding:32px;transition:transform .25s,box-shadow .25s,opacity .7s}
+.pillar:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pillar .ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin-bottom:22px}
+.pillar .ic svg{width:34px;height:34px}
+.pillar p{color:var(--soft);margin:0}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px;position:relative}
+.steps::before{content:"";position:absolute;top:34px;left:17%;right:17%;border-top:3px dashed var(--sun)}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{display:none}}
+.step{text-align:center;position:relative;padding:0 10px}
+.step .n{width:68px;height:68px;margin:0 auto 18px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 0 0 8px var(--bg)}
+.step .n svg{width:30px;height:30px}
+.step p{color:var(--soft);max-width:22em;margin:0 auto}
+
+.impact{background:var(--band);color:#FDF8EE}
+.impact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:center}
+@media(max-width:900px){.impact .wrap{grid-template-columns:minmax(0,1fr)}}
+.big{font:700 clamp(60px,11vw,140px)/.95 Fredoka,sans-serif;color:var(--sun);letter-spacing:-.02em}
+.big small{font-size:clamp(20px,2vw,26px);display:block;color:#FDF8EE;letter-spacing:0;margin-bottom:12px;font-weight:600}
+.impact p{color:#D7E6D3;font-size:19px;max-width:28em}
+.ring{justify-self:center;width:min(100%,320px)}
+.ring svg{width:100%;height:auto}
+
+.ways{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;margin-top:44px}
+@media(max-width:960px){.ways{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px}
+@media(max-width:500px){.card{padding:24px}}
+.donate{border:3px solid var(--sun);position:relative}
+.donate .tag{position:absolute;top:-15px;left:28px;background:var(--sun);color:#18261B;font:600 14px Fredoka,sans-serif;border-radius:999px;padding:4px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.chip{min-height:46px;padding:0 18px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--green);background:light-dark(#E9F6EA,#1D3E27)}
+.amt{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:0 14px;min-height:46px;max-width:240px;font-weight:600}
+.amt input{border:0;background:transparent;color:var(--ink);font:600 16px "Plus Jakarta Sans",sans-serif;width:100%;outline:none}
+.amt:focus-within{border-color:var(--green)}
+.dsteps{list-style:none;counter-reset:d;margin:22px 0 0;padding:0;display:grid;gap:22px}
+.dsteps li{counter-increment:d;position:relative;padding-left:52px}
+.dsteps li::before{content:counter(d);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--sun);color:#18261B;display:grid;place-items:center;font:600 17px Fredoka,sans-serif}
+.dsteps li>b{display:block;font:600 19px Fredoka,sans-serif;margin-bottom:4px}
+.dsteps .chips{margin:12px 0}
+.acct{font:600 20px Fredoka,sans-serif;letter-spacing:.02em}
+@media(max-width:500px){.dsteps li{padding-left:0;padding-top:46px}}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.row span:first-child{color:var(--soft);font-size:15px;margin-right:auto}
+.copy{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.side{display:grid;gap:22px}
+.side .card p{color:var(--soft)}
+.side .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+.founder .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:44px;align-items:center}
+.founder img{width:200px;height:200px}
+@media(max-width:700px){.founder .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.founder img{width:120px;height:120px}}
+.founder blockquote{margin:0 0 18px;font:500 clamp(26px,3.4vw,38px)/1.25 Fredoka,sans-serif}
+.founder p{color:var(--soft);margin:0}
+
+.faq .wrap{max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 24px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:22px 0;font:600 19px Fredoka,sans-serif;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--green);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);margin:0 0 22px}
+
+.contact{padding-bottom:0}
+.cta{background:var(--deep);color:#FDF8EE;border-radius:36px;padding:clamp(28px,6vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:900px){.cta{grid-template-columns:minmax(0,1fr)}}
+.cinfo{display:grid;gap:12px}
+.cinfo div{background:rgba(255,255,255,.08);border-radius:18px;padding:16px 20px}
+.cinfo b{display:block;color:var(--sun);font-size:14px;margin-bottom:2px}
+.cinfo .ph{background:rgba(0,0,0,.25);color:#FDF8EE}
+footer{padding:64px 0 100px;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer nav a{font-size:15px}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:30;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:32px;height:32px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);animation:pulse 2.4s infinite;z-index:-1}
+.fab span{position:absolute;right:74px;white-space:nowrap;background:var(--card);color:var(--ink);border:1px solid var(--line);font:600 14px "Plus Jakarta Sans",sans-serif;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow);opacity:0;transform:translateX(6px);transition:.2s;pointer-events:none}
+.fab:hover span,.fab:focus-visible span{opacity:1;transform:none}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}80%,100%{transform:scale(1.6);opacity:0}}
+
+.float{animation:float 6s ease-in-out infinite}
+.float2{animation:float 7s ease-in-out -2s infinite}
+.rays{animation:spin 40s linear infinite;transform-origin:470px 110px}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.svg" alt="">Mrs Ishaq</a>
+    <nav id="nav">
+      <a href="#mission">Mission</a>
+      <a href="#how">How it works</a>
+      <a href="#impact">Impact</a>
+      <a href="#involve">Get involved</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn ghost wa-top" data-wa="general" href="#contact">WhatsApp</a>
+    <a class="btn sun" href="#involve">Donate</a>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="pill"><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7-4.4-9.3-9C1 8.5 3.4 5 7 5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 6 3.5 4.3 7-2.3 4.6-9.3 9-9.3 9z"/></svg></i>Non-profit for education in Pakistan</div>
+      <h1>Every child deserves the <span class="hl">chance to learn.</span></h1>
+      <p class="lead">Mrs Ishaq is a non-profit organization working for equal educational opportunities for all, so no child is held back from learning because of what their family can afford.</p>
+      <div class="acts">
+        <a class="btn sun" href="#involve">Support a child's education</a>
+        <a class="btn wa" data-wa="general" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg>Chat on WhatsApp</a>
+      </div>
+      <div class="facts">
+        <div><b>PKR 40 lakh+</b><span>raised for education</span></div>
+        <div><b>Since 2023</b><span>working for children</span></div>
+        <div><b>For every child</b><span>whatever their family earns</span></div>
+      </div>
+    </div>
+    <div class="art">
+      <svg class="scene" viewBox="0 0 600 500" role="img" aria-label="A smiling child holding books in front of a small village school on green hills under a warm sun">
+        <defs><clipPath id="clip"><path d="M300 8C430 8 560 60 584 190 606 320 540 470 380 492 230 512 70 470 26 340-18 210 40 40 170 16 214 8 258 8 300 8Z"/></clipPath></defs>
+        <g clip-path="url(#clip)">
+          <rect width="600" height="500" fill="#FFE6A8"/>
+          <g class="rays" fill="#FFF3D1" opacity=".75"><path d="M470 110 L700 40 L700 120Z"/><path d="M470 110 L640 330 L560 360Z"/><path d="M470 110 L300 -60 L380 -80Z"/><path d="M470 110 L250 150 L260 80Z"/><path d="M470 110 L560 -80 L640 -40Z"/></g>
+          <circle cx="470" cy="110" r="60" fill="#F4B53F"/>
+          <g fill="#FDF8EE" class="float2"><ellipse cx="140" cy="100" rx="56" ry="18"/><ellipse cx="176" cy="86" rx="36" ry="22"/><ellipse cx="350" cy="70" rx="40" ry="13"/></g>
+          <path d="M0 310 C120 240 230 260 320 290 C420 320 520 260 600 270 V500 H0Z" fill="#7CC383"/>
+          <g stroke="#1B2A1E" stroke-width="6" stroke-linejoin="round">
+            <rect x="70" y="222" width="160" height="96" rx="4" fill="#FDF8EE"/>
+            <path d="M54 226 L150 160 L246 226Z" fill="#E2574C"/>
+            <rect x="132" y="258" width="36" height="60" rx="4" fill="#1E6B2A"/>
+            <rect x="88" y="248" width="30" height="28" rx="3" fill="#F4B53F"/>
+            <rect x="182" y="248" width="30" height="28" rx="3" fill="#F4B53F"/>
+            <circle cx="150" cy="199" r="12" fill="#F4B53F"/>
+          </g>
+          <rect x="508" y="236" width="16" height="74" rx="4" fill="#8A5A2B"/>
+          <g fill="#1E6B2A"><circle cx="516" cy="214" r="40"/><circle cx="488" cy="238" r="27"/><circle cx="545" cy="238" r="27"/></g>
+          <path d="M0 370 C140 330 260 340 360 360 C460 380 540 350 600 340 V500 H0Z" fill="#2E9B3E"/>
+          <path d="M150 318 C170 352 250 362 300 392 C330 412 330 450 320 500 H376 C384 440 362 394 320 372 C270 348 200 342 168 318Z" fill="#FDF8EE" opacity=".85"/>
+          <g class="float"><g transform="translate(236 172) scale(.68)">
+            <g stroke="#1B2A1E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M150 400 C150 320 196 286 256 286 C316 286 362 320 362 400 Z" fill="#FDF8EE"/>
+              <rect x="236" y="252" width="40" height="40" rx="8" fill="#F2C9A0"/>
+              <circle cx="256" cy="206" r="58" fill="#F2C9A0"/>
+              <path d="M198 200 C192 148 228 128 258 130 C296 130 322 154 314 200 C300 180 282 170 262 172 C242 172 226 166 214 176 C208 182 202 190 198 200 Z" fill="#F4B53F"/>
+              <rect x="186" y="318" width="140" height="30" rx="6" fill="#F4B53F"/>
+              <rect x="176" y="348" width="160" height="32" rx="6" fill="#FDF8EE"/>
+              <rect x="170" y="380" width="172" height="36" rx="6" fill="#1E6B2A"/>
+              <circle cx="170" cy="364" r="20" fill="#F2C9A0"/>
+              <circle cx="342" cy="364" r="20" fill="#F2C9A0"/>
+            </g>
+            <circle cx="236" cy="208" r="6" fill="#1B2A1E"/><circle cx="276" cy="208" r="6" fill="#1B2A1E"/>
+            <path d="M236 228 Q256 244 276 228" fill="none" stroke="#1B2A1E" stroke-width="7" stroke-linecap="round"/>
+            <path d="M256 338 C240 326 236 316 244 310 C250 306 256 310 256 316 C256 310 262 306 268 310 C276 316 272 326 256 338 Z" fill="#E2574C"/>
+          </g></g>
+          <g class="float2" stroke="#1B2A1E" stroke-width="4" stroke-linejoin="round">
+            <path d="M420 300 l22 -10 l22 10 v22 l-22 -10 l-22 10z" fill="#FDF8EE"/>
+            <path d="M442 290 v22"/>
+            <path d="M80 400 l10 -18 l10 18 l-10 6z" fill="#F4B53F"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="reality">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kids" aria-hidden="true" id="kids"></div>
+      <p class="cap">About 1 in 3 children aged 5 to 16 in Pakistan is out of school. Source: <a href="https://www.unicef.org/pakistan/education" target="_blank" rel="noopener">UNICEF Pakistan</a></p>
+    </div>
+    <div class="rv">
+      <div class="stat">25.1 million</div>
+      <h2>children in Pakistan are not in school.</h2>
+      <p class="lead">That's roughly a third of all children aged 5 to 16. Behind every number is a child with a dream. We believe money should never be the reason that dream stops.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mission" class="mission">
+  <div class="wrap">
+    <div class="head2 rv">
+      <h2>Money should never decide who gets to learn.</h2>
+      <p class="lead">Mrs Ishaq began in October 2023 with a simple belief: a child's education shouldn't depend on their family's income. We work to remove the financial barriers that keep children away from learning.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="rv" style="text-align:center;max-width:760px;margin:0 auto">
+      <h2>How your support reaches a child</h2>
+      <p class="lead" style="margin:0 auto">Simple, direct and personal, from you to a child's education.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section id="impact" class="impact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="big"><small>Raised so far</small><span id="counter">PKR 40</span> lakh+</div>
+      <p style="margin-top:22px">Over 4 million rupees, given by people who believe every child should be able to learn. Thank you to everyone who has been part of it since 2023.</p>
+    </div>
+    <div class="ring rv" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="16"/>
+        <circle id="arc" cx="100" cy="100" r="86" fill="none" stroke="#F4B53F" stroke-width="16" stroke-linecap="round" stroke-dasharray="541" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+        <image href="logo.svg" x="40" y="40" width="120" height="120"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="involve">
+  <div class="wrap">
+    <div class="rv" style="max-width:760px">
+      <h2>Be the reason a child keeps learning</h2>
+      <p class="lead">Give, volunteer or simply share. Every bit of help counts, and we'll personally thank you.</p>
+    </div>
+    <div class="ways">
+      <div class="card donate rv">
+        <span class="tag">Donate</span>
+        <h3>Make a donation</h3>
+        <p style="color:var(--soft)">Every rupee helps a child keep learning. It takes three quick steps.</p>
+        <ol class="dsteps">
+          <li><b>Pick an amount</b>
+            <div class="chips" id="chips" role="group" aria-label="Donation amount"></div>
+            <label class="amt" for="custom"><span>PKR</span><input id="custom" inputmode="numeric" autocomplete="off" placeholder="Other amount" aria-label="Other amount in PKR"></label>
+          </li>
+          <li><b>Send it with SadaPay</b>
+            <div class="row"><span>SadaPay number</span><span class="acct" data-copy="03044573944">0304 4573944</span></div>
+            <div class="row"><span>Account title</span><span>Muhammad Ali Raza</span></div>
+          </li>
+          <li><b>Share your screenshot</b>
+            <p style="color:var(--soft);margin:4px 0 14px">Send us your payment screenshot on WhatsApp so we can confirm it and thank you.</p>
+            <a class="btn wa" data-wa="proof" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg>Share payment screenshot</a>
+          </li>
+        </ol>
+      </div>
+      <div class="side">
+        <div class="card rv">
+          <h3>Volunteer with us</h3>
+          <p>Teach, organize, help with outreach or lend your skills. Tell us a little about yourself and we'll find the right fit.</p>
+          <a class="btn wa" data-wa="volunteer" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg>I want to volunteer</a>
+        </div>
+        <div class="card rv">
+          <h3>Spread the word</h3>
+          <p>Share our mission with family and friends. More people knowing means more children supported.</p>
+          <div class="btns">
+            <a class="btn wa" id="shareWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg>Share on WhatsApp</a>
+            <button class="btn ghost" id="copyLink" type="button">Copy link</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="founder mission">
+  <div class="wrap rv">
+    <img src="logo.svg" alt="Mrs Ishaq logo">
+    <div>
+      <blockquote>Started in 2023 with one idea: equal education for every child.</blockquote>
+      <p><b style="color:var(--ink)">Muhammad Ali Raza</b> &middot; Founder, Mrs Ishaq</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2 class="rv">Questions people ask</h2>
+    <div class="rv" style="margin-top:28px">
+      <details><summary>How can I donate?</summary><p>Pick an amount, send it with SadaPay to 0304 4573944, then tap "Share payment screenshot" to send us your receipt on WhatsApp. We'll confirm once it arrives.</p></details>
+      <details><summary>Can I donate any amount?</summary><p>Yes. Every contribution matters, small or large.</p></details>
+      <details><summary>How can I volunteer?</summary><p>Tap "I want to volunteer" and send us a message on WhatsApp. Tell us what you'd like to help with, and we'll get back to you.</p></details>
+      <details><summary>How do I stay updated on your work?</summary><p>Message us on WhatsApp and we'll be happy to share updates on how your support is helping.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="cta rv">
+      <div>
+        <h2>Let's talk on WhatsApp</h2>
+        <p class="lead" style="color:#D7E6D3">Questions, ideas or want to help? Send us a message and someone from our team will reply.</p>
+        <a class="btn sun" data-wa="general" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg>Start a chat</a>
+      </div>
+      <div class="cinfo">
+        <div><b>WhatsApp</b><span id="waShow">+92 304 4573944</span></div>
+        <div><b>Donations (SadaPay)</b><span>0304 4573944</span></div>
+        <div><b>Where we work</b><span>Pakistan</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" style="margin:0"><img src="logo.svg" alt="">Mrs Ishaq</a>
+    <nav><a href="#mission">Mission</a><a href="#impact">Impact</a><a href="#involve">Donate</a><a href="#faq">FAQ</a><a data-wa="general" href="#contact">Contact</a></nav>
+    <span style="width:100%">&copy; <span id="yr">2026</span> Mrs Ishaq. A non-profit for equal education.</span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="general" href="#contact" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ic"/></svg><span>Chat with us</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa-ic" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.27-.2-.57-.34m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol></svg>
+
+<script>
+{
+  // EDIT: put your WhatsApp number here in international format, digits only (for example 923001234567).
+  const WHATSAPP = '923044573944';
+
+  const MSG = {
+    general: "Hi! I'd like to know more about Mrs Ishaq.",
+    volunteer: "Hi! I'd like to volunteer with Mrs Ishaq.",
+    proof: a => `Hi! I've just donated${a ? ' PKR ' + a : ''} to Mrs Ishaq through SadaPay. Sharing my payment screenshot here.`,
+    donate: a => a ? `Hi! I'd like to donate PKR ${a} to Mrs Ishaq.` : "Hi! I'd like to make a donation to Mrs Ishaq."
+  };
+  const fmt = n => Number(n).toLocaleString('en-PK');
+  const waLink = text => WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}` : '#contact';
+  let amount = 5000;
+
+  const setLinks = () => {
+    document.querySelectorAll('[data-wa]').forEach(a => {
+      const k = a.dataset.wa;
+      const v = MSG[k]; a.href = waLink(typeof v === 'function' ? v(amount ? fmt(amount) : '') : v);
+      if (WHATSAPP) { a.target = '_blank'; a.rel = 'noopener'; }
+    });
+  };
+  if (WHATSAPP) {
+    const s = document.getElementById('waShow');
+    s.className = ''; s.textContent = '+92 304 4573944';
+  }
+
+  const pillars = [
+    ['#F4B53F', '<path d="M17 4l3.2 7 7.8.9-5.8 5.2 1.6 7.6L17 20.8l-6.8 3.9 1.6-7.6L6 11.9l7.8-.9z" fill="#FDF8EE" stroke="#1B2A1E" stroke-width="2.2" stroke-linejoin="round"/>', 'Empowering dreams', 'Helping children believe their goals are within reach, and giving them the means to chase them.'],
+    ['#2E9B3E', '<path d="M6 17h20M19 10l7 7-7 7" fill="none" stroke="#FDF8EE" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 7v20" stroke="#FDF8EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 5"/>', 'Removing barriers', 'Making sure the cost of learning is never the reason a child has to stop.'],
+    ['#E2574C', '<path d="M17 28V15M17 15c0-5 3.5-9 9-9 0 5-3.5 9-9 9zM17 20c0-4.5-3-7-8-7 0 4.5 3 7 8 7z" fill="#FDF8EE" stroke="#1B2A1E" stroke-width="2.2" stroke-linejoin="round"/>', 'Fostering future leaders', 'Investing in young people who will go on to shape their families and communities.']
+  ];
+  document.getElementById('pillars').innerHTML = pillars.map(([c, i, t, d]) =>
+    `<div class="pillar rv"><div class="ic" style="background:${c}"><svg viewBox="0 0 34 34">${i}</svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  const steps = [
+    ['<path d="M15 26s-9-5.6-11.5-11C2 10.6 4.8 6 9.3 6c2.4 0 4.3 1.4 5.7 3.4C16.4 7.4 18.3 6 20.7 6 25.2 6 28 10.6 26.5 15 24 20.4 15 26 15 26z" fill="#E2574C" stroke="#1B2A1E" stroke-width="2"/>', 'You give', 'Donate any amount, or give your time as a volunteer.'],
+    ['<path d="M5 15h20M18 8l7 7-7 7" fill="none" stroke="#1B2A1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>', 'We clear the cost barrier', 'Your support goes toward the costs that keep a child from learning.'],
+    ['<path d="M4 9l11-4 11 4-11 4z M8 11v6c0 2 3.5 4 7 4s7-2 7-4v-6" fill="#FDF8EE" stroke="#1B2A1E" stroke-width="2.2" stroke-linejoin="round"/>', 'A child keeps learning', 'One more child stays on the path to a brighter future.']
+  ];
+  document.getElementById('steps').innerHTML = steps.map(([i, t, d]) =>
+    `<div class="step rv"><div class="n"><svg viewBox="0 0 30 30">${i}</svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  const kid = '<svg viewBox="0 0 60 80"><circle cx="30" cy="22" r="13" fill="#F2C9A0" stroke="#1B2A1E" stroke-width="3"/><path d="M17 21c-1-9 6-13 13-13s14 5 12 13c-3-4-7-5-11-5s-8-1-11 2z" fill="#F4B53F" stroke="#1B2A1E" stroke-width="3" stroke-linejoin="round"/><path d="M8 76c0-18 9-26 22-26s22 8 22 26z" fill="#2E9B3E" stroke="#1B2A1E" stroke-width="3" stroke-linejoin="round"/></svg>';
+  document.getElementById('kids').innerHTML = [0, 1, 2].map(i => `<div class="kid${i === 2 ? ' out' : ''}">${kid}</div>`).join('');
+
+  const amounts = [1000, 5000, 10000, 25000];
+  const chipsEl = document.getElementById('chips'), custom = document.getElementById('custom');
+  const drawChips = sel => {
+    chipsEl.innerHTML = amounts.map(a => `<button type="button" class="chip" data-a="${a}" aria-pressed="${a === sel}">PKR ${fmt(a)}</button>`).join('');
+  };
+  chipsEl.addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    amount = +b.dataset.a; custom.value = ''; drawChips(amount); setLinks();
+  });
+  custom.addEventListener('input', () => {
+    custom.value = custom.value.replace(/\D/g, '').slice(0, 9);
+    amount = custom.value ? +custom.value : 5000;
+    drawChips(custom.value ? 0 : amount);
+    setLinks();
+  });
+  drawChips(amount); setLinks();
+
+  document.querySelectorAll('[data-copy]').forEach(el => {
+    if (el.classList.contains('ph')) return;
+    const b = document.createElement('button');
+    b.className = 'copy'; b.type = 'button'; b.textContent = 'Copy';
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(el.dataset.copy || el.textContent.trim()); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select and copy'; }
+      setTimeout(() => { b.textContent = 'Copy'; }, 2000);
+    });
+    el.after(b);
+  });
+
+  const pageUrl = () => location.href.split('#')[0];
+  document.getElementById('shareWa').href = 'https://wa.me/?text=' + encodeURIComponent('Mrs Ishaq helps children get an education, whatever their family can afford. Have a look: ' + pageUrl());
+  const copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(pageUrl()); copyBtn.textContent = 'Link copied'; } catch (e) { copyBtn.textContent = 'Copy failed'; }
+    setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 2200);
+  });
+
+  const nav = document.getElementById('nav'), menu = document.getElementById('menu');
+  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(o)); });
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
+
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr.classList.toggle('sc', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const counter = document.getElementById('counter'), arc = document.getElementById('arc');
+  let counted = false;
+  const runCount = () => {
+    if (counted || still) return; counted = true;
+    const t0 = performance.now(), dur = 1600;
+    const tick = now => {
+      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      counter.textContent = 'PKR ' + Math.round(40 * e);
+      arc.setAttribute('stroke-dashoffset', String(541 * (1 - e)));
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      if (en.target.closest('#impact')) runCount();
+      io.unobserve(en.target);
+    }), { threshold: 0.12 });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
