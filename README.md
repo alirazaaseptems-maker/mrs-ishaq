@@ -1,4 +1,4 @@
-# Mrs Ishaq website
+# Shahnaz website
 
 A fast static website (no build step). Files:
 
@@ -10,12 +10,12 @@ A fast static website (no build step). Files:
 
 WhatsApp and SadaPay donations use +92 304 4573944. To change the WhatsApp number, edit `const WHATSAPP = '923044573944';` near the bottom of `index.html` (international format, digits only), and update the two places that show the number as text.
 
-## Deploy to Vercel (project name: mrs-ishaq)
+## Deploy to Vercel (project name: shahnaz)
 
-Name the project `mrs-ishaq` so the address is mrs-ishaq.vercel.app (if that name is taken, Vercel suggests a close one).
+Name the project `shahnaz` so the address is shahnaz.vercel.app (if that name is taken, Vercel suggests a close one).
 
 Option 1, from GitHub (recommended):
-1. Push this folder to a GitHub repository named `mrs-ishaq`.
+1. Push this folder to a GitHub repository named `shahnaz`.
 2. In Vercel, Add New > Project, import that repository.
 3. Framework Preset "Other", no build command. Click Deploy.
 
@@ -23,7 +23,7 @@ Option 2, from the terminal:
 ```
 npm i -g vercel
 cd website
-vercel --prod --name mrs-ishaq
+vercel --prod --name shahnaz
 ```
 
 To use your own domain later, open the project in Vercel, go to Settings > Domains and add it.
